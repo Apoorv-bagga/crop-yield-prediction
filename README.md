@@ -14,7 +14,7 @@ Based on: Abdel-salam et al. (2024), "A proposed framework for crop yield predic
 | LightGBM (tuned) | 0.760 | 274.2 | 217.5 | 4.37% |
 | CatBoost (tuned) | 0.725 | 293.9 | 225.5 | 4.63% |
 | XGBoost (tuned) | 0.723 | 295.1 | 232.2 | 4.66% |
-| *Paper's ICOA-SVR* | *0.572* | *—* | *—* | *—* |
+| SVR | 0.572 | 302.47 | — | — |
 
 **+40.4% relative improvement** over the paper's best R² of 0.572.
 
